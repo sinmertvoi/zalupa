@@ -1,0 +1,8 @@
+{
+  "name": "sborka",
+  "version": "2.1.0",
+  "description": "Сборка — поиск команды для студенческих проектов (HTML/CSS/JS + Node.js + SQLite)",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" }
+}
